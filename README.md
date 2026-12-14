@@ -49,7 +49,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 9,684 · **Forks**: 1,052 · **Open issues**: 357 · **Contributors**: 19
+- **Stars**: 9,684 · **Forks**: 1,051 · **Open issues**: 357 · **Contributors**: 19
 
 ## Totals (cumulative)
 
@@ -59,12 +59,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-14 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-14 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-16 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-18 | 0 | 2 | 0 | 0 | 0 | 2 |
-| last720d | 2024-12-23 | 0 | 2 | 2 | 6 | 4 | 7 |
+| 30d | 2026-11-14 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-15 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-15 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-17 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-19 | 0 | 2 | 0 | 0 | 0 | 2 |
+| last720d | 2024-12-24 | 0 | 2 | 2 | 6 | 4 | 7 |
 
 ## Release assets
 
@@ -127,4 +127,4 @@ Install metadata for aliyundrive-webdav lives in the [x-cmd/install](https://git
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:29:18Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:16:07Z._
